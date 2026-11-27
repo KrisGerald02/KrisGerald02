@@ -34,7 +34,7 @@
   </a>
 </p>
 
-<!-- TOP REPOSITORIES -->
+<!-- TOP REPOSITORIES 
 <h2>🐰 My Top Repositories</h2>
 
 <p>
@@ -53,6 +53,7 @@
     />
   </a>
 </p>
+-->
 
 <!-- TOOLS -->
 <details open>

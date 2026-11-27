@@ -71,7 +71,6 @@
     <img src="https://img.shields.io/badge/SQL_Server-CC2927.svg?logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
     <img src="https://img.shields.io/badge/PostgreSQL-336791.svg?logo=postgresql&logoColor=white" alt="PostgreSQL"/>
     <img src="https://img.shields.io/badge/BigQuery-4285F4.svg?logo=googlebigquery&logoColor=white" alt="BigQuery"/>
-    <img src="https://img.shields.io/badge/Vercel-000000.svg?logo=vercel&logoColor=white" alt="Vercel"/>
   </p>
 
   <h3>📊 BI & Visualization</h3>
@@ -88,7 +87,6 @@
     <img src="https://img.shields.io/badge/VS_Code-0078D7.svg?logo=visual-studio-code&logoColor=white" alt="Visual Studio Code"/>
     <img src="https://img.shields.io/badge/Xcode-1793D1.svg?logo=xcode&logoColor=white" alt="Xcode"/>
     <img src="https://img.shields.io/badge/Android_Studio-3DDC84.svg?logo=androidstudio&logoColor=white" alt="Android Studio"/>
-    <img src="https://img.shields.io/badge/Arduino-00979D.svg?logo=arduino&logoColor=white" alt="Arduino"/>
     <img src="https://img.shields.io/badge/Git-F05032.svg?logo=git&logoColor=white" alt="Git"/>
     <img src="https://img.shields.io/badge/Office_365-D83B01.svg?logoColor=white" alt="Office 365"/>
   </p>

@@ -66,7 +66,7 @@
     <img src="https://img.shields.io/badge/Kotlin-7F52FF.svg?logo=kotlin&logoColor=white" alt="Kotlin"/>
   </p>
 
-  <h3>🗄️ Databases & Cloud</h3>
+  <h3>🗄️ Databases </h3>
   <p>
     <img src="https://img.shields.io/badge/SQL_Server-CC2927.svg?logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
     <img src="https://img.shields.io/badge/PostgreSQL-336791.svg?logo=postgresql&logoColor=white" alt="PostgreSQL"/>
@@ -76,6 +76,7 @@
   <h3>📊 BI & Visualization</h3>
   <p>
     <img src="https://img.shields.io/badge/Power_BI-F7DF1E.svg?logo=powerbi&logoColor=black" alt="Power BI"/>
+    <img src="https://img.shields.io/badge/Tableau-FFFFFF.svg?logo=powerbi&logoColor=black" alt="Tableau"/>
     <img src="https://img.shields.io/badge/Looker_Studio-4285F4.svg?logo=looker&logoColor=white" alt="Looker Studio"/>
     <img src="https://img.shields.io/badge/Excel-34A853.svg?logo=microsoft-excel&logoColor=white" alt="Excel"/>
     <img src="https://img.shields.io/badge/Google_Sheets-34A853.svg?logo=googlesheets&logoColor=white" alt="Google Sheets"/>

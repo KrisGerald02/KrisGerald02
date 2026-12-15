@@ -62,7 +62,7 @@
   <h3>👨‍💻 Programming Languages</h3>
   <p>
     <img src="https://img.shields.io/badge/Python-14354C.svg?logo=python&logoColor=white" alt="Python"/>
-    <img src="https://img.shields.io/badge/Swift-E34F26.svg?logo=swift&logoColor=white" alt="Swift"/>
+  <!--<img src="https://img.shields.io/badge/Swift-E34F26.svg?logo=swift&logoColor=white" alt="Swift"/> -->
     <img src="https://img.shields.io/badge/Kotlin-7F52FF.svg?logo=kotlin&logoColor=white" alt="Kotlin"/>
   </p>
 
